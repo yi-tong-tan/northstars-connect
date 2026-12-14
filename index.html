@@ -114,6 +114,90 @@ h2,h3{letter-spacing:1.2px;font-weight:400}
 #templateBtn,#templateBtn:hover{background:#ffffff;color:#173d80;border:1px solid #173d80}
 #templateBtn:hover{background:#edf2fa}
 .brand-mark img{width:100%;height:100%;object-fit:contain;border-radius:inherit;display:block}
+
+.room-scroll{overflow:auto}.room{position:relative;min-width:650px;border:2px solid #173d80;background:#faf8f3;padding:110px 48px 65px 45px;border-radius:5px}.room-board{position:absolute;top:12px;left:32%;width:43%;background:white;border:1px solid #173d80;text-align:center;padding:8px}.room-teacher{position:absolute;top:53px;left:45px;background:#eee2ca;border:1px solid #b49a68;padding:10px;font-size:12px}.room-windows{position:absolute;left:0;top:110px;bottom:65px;width:23px;background:repeating-linear-gradient(to bottom,#cce6f4 0 45px,#faf8f3 45px 65px);writing-mode:vertical-rl;text-align:center;color:#173d80;font-size:12px}.room-door{position:absolute;right:0;width:39px;height:48px;border:1px solid #b49a68;border-radius:0 0 0 40px;background:white;font-size:10px;display:grid;place-items:center}.room-door.front{top:8px}.room-door.back{bottom:8px}.room-grid{display:grid;gap:22px 18px}.room-group{min-width:0;border:1px dashed #b7c2d2;padding:8px;border-radius:5px;background:#f1f4f8}.room-group h3{margin:0 0 7px;text-align:center;font-size:15px}.desk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.desk{background:white;border:1px solid #a9b7ca;border-radius:3px;padding:6px 4px;min-height:62px;overflow-wrap:anywhere;font-size:11px;color:#173d80;cursor:pointer}.desk:last-child:nth-child(odd){grid-column:1/-1;width:50%;justify-self:center}.desk strong{display:block;font-size:12px}.desk.selected,.room-group.selected{outline:3px solid #c92840}.room-group select{width:100%;font-size:11px;margin-top:6px}.room-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.room-tools select{width:auto}.room-tools label{font-size:13px}.room-note{font-size:12px;color:#53617a}@media print{body *{visibility:hidden}#groupOutput,#groupOutput *{visibility:visible}#groupOutput{position:absolute;left:0;top:0;width:100%}.room-tools,.room-note,.room-group select{display:none!important}.room{min-width:0;break-inside:avoid}.room-scroll{overflow:visible}.desk{font-size:9px}.room-grid{gap:8px}}
+
+.desk,.desk:hover,.desk:focus,.desk:active{background:#fff!important;color:#17243b!important;box-shadow:none;text-align:center;white-space:normal;line-height:1.3;min-height:76px;padding:8px 5px;letter-spacing:normal;text-transform:none}.desk strong{color:#17243b!important;font-family:Outfit,Arial,sans-serif;font-size:13px;font-weight:600;white-space:normal;overflow-wrap:anywhere}.desk .profile{display:block;color:#53617a!important;font-size:11px;margin-top:4px}.room{min-width:calc(var(--room-cols,3) * 205px + 100px)}.student-mode main>section:not(:last-child){display:none}.student-mode .room-note,.student-mode .room-group select,.student-mode #resetRoom,.student-mode #roomCols,.student-mode .room-tools label{display:none}.student-mode .desk{cursor:default}.student-mode .desk.selected{outline:none}.view-switch{margin-top:10px;display:flex;gap:8px;align-items:center}.view-switch button{color:#173d80!important;background:#fff!important;border:1px solid #173d80}.view-switch button.active{color:white!important;background:#173d80!important}@media print{.view-switch{display:none!important}.room{min-width:0!important}.desk strong{font-size:10px}}
+
+.disc-legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.disc-legend span{padding:5px 9px;border-radius:5px;color:#17243b;border:1px solid;font-size:12px}.disc-D{--disc-bg:#fce1e4;--disc-border:#d94b55}.disc-I{--disc-bg:#fff3cd;--disc-border:#d5a321}.disc-S{--disc-bg:#e0f3e5;--disc-border:#36a269}.disc-C{--disc-bg:#dfebfc;--disc-border:#3976c5}.desk[class*="disc-"],.disc-legend span{background:var(--disc-bg)!important;border-color:var(--disc-border)!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.student-mode .desk{background:white!important;border-color:#a9b7ca!important}
+</style>
+<style>.student.disc-D{background:#FCE1E4!important}.student.disc-I{background:#FFF3CD!important}.student.disc-S{background:#E0F3E5!important}.student.disc-C{background:#DFEBFC!important}.student strong{color:#17243b!important}.student small{color:#53617a!important}.student[class*="disc-"] .traits{background:rgba(255,255,255,.75);color:#173d80}.student-mode .student{background:#fff!important}</style><style>.room{min-width:calc(var(--room-cols,3) * 210px + 95px)}.room-group h3[draggable=true],.desk[draggable=true]{cursor:grab}.room-group h3[draggable=true]:active,.desk[draggable=true]:active{cursor:grabbing}.drop-target{outline:3px solid #c69a48!important;outline-offset:2px}.student-mode .room-group h3{cursor:default}@media print{.room{min-width:0}}</style><style>.student[data-list-seat]{cursor:grab}.student.swap-selected,.student.drop-target{outline:3px solid #173d80;outline-offset:-3px}</style><style>
+.desk-grid.five-desks{grid-template-columns:repeat(6,minmax(0,1fr))}
+.desk-grid.five-desks>.desk{grid-column:span 2;width:auto;justify-self:stretch;min-width:0}
+.desk-grid.five-desks>.desk:nth-child(4){grid-column:2/span 2}
+.desk-grid.five-desks>.desk:nth-child(5){grid-column:4/span 2;width:auto;justify-self:stretch}
+.room{min-width:calc(var(--room-cols,4) * 270px + 95px)}
+@media print{.room{min-width:0!important}}
+</style><style>.room-empty{min-height:120px;border:2px dashed #c4cbd5;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#53617a;font-size:12px;text-align:center}.room-empty.drop-target{background:#e1ebfa;border-color:#173d80}.student-mode .room-empty{border-color:transparent}@media print{.room-empty{border-color:transparent}.room-empty span{display:none}}</style><style>
+.desk-grid.l-left{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto)}
+.desk-grid.l-left>.desk:nth-child(1){grid-row:1;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-left>.desk:nth-child(2){grid-row:2;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-left>.desk:nth-child(3){grid-row:3;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-left>.desk:nth-child(4){grid-row:3;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-left>.desk:nth-child(5){grid-row:2;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-right{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto)}
+.desk-grid.l-right>.desk:nth-child(1){grid-row:1;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-right>.desk:nth-child(2){grid-row:2;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-right>.desk:nth-child(3){grid-row:3;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-right>.desk:nth-child(4){grid-row:3;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-right>.desk:nth-child(5){grid-row:2;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto)}
+.desk-grid.l-horizontal>.desk:nth-child(1){grid-row:1;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal>.desk:nth-child(2){grid-row:2;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal>.desk:nth-child(3){grid-row:2;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal>.desk:nth-child(4){grid-row:2;grid-column:3;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal>.desk:nth-child(5){grid-row:1;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal-mirror{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto)}
+.desk-grid.l-horizontal-mirror>.desk:nth-child(1){grid-row:1;grid-column:3;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal-mirror>.desk:nth-child(2){grid-row:2;grid-column:3;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal-mirror>.desk:nth-child(3){grid-row:2;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal-mirror>.desk:nth-child(4){grid-row:2;grid-column:1;width:auto;min-width:0;justify-self:stretch}
+.desk-grid.l-horizontal-mirror>.desk:nth-child(5){grid-row:1;grid-column:2;width:auto;min-width:0;justify-self:stretch}
+</style><style>
+.desk-grid.five-desks.two-front>.desk:nth-child(1){grid-row:1;grid-column:2/span 2}
+.desk-grid.five-desks.two-front>.desk:nth-child(2){grid-row:1;grid-column:4/span 2}
+.desk-grid.five-desks.two-front>.desk:nth-child(3){grid-row:2;grid-column:1/span 2}
+.desk-grid.five-desks.two-front>.desk:nth-child(4){grid-row:2;grid-column:3/span 2}
+.desk-grid.five-desks.two-front>.desk:nth-child(5){grid-row:2;grid-column:5/span 2}
+.shape-picker{margin-top:6px;color:#173d80}.shape-picker summary{display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;background:white;border:1px solid #a9b7ca;border-radius:5px;list-style:none}.shape-picker summary::-webkit-details-marker{display:none}.shape-options{display:flex;flex-wrap:wrap;gap:4px;padding:5px 0}.shape-options button{display:grid;place-items:center;background:white!important;color:#173d80!important;border:1px solid #a9b7ca;padding:2px;min-width:36px;border-radius:4px;box-shadow:none}.shape-options button[aria-pressed=true]{outline:2px solid #173d80;background:#e5edf8!important}.shape-options button:hover{background:#e5edf8!important}@media print{.shape-picker{display:none!important}}
+</style><style>
+.desk-grid.five-desks.horseshoe>.desk:nth-child(1){grid-row:1;grid-column:1/span 2}
+.desk-grid.five-desks.horseshoe>.desk:nth-child(2){grid-row:1;grid-column:5/span 2}
+.desk-grid.five-desks.horseshoe>.desk:nth-child(3){grid-row:2;grid-column:1/span 2}
+.desk-grid.five-desks.horseshoe>.desk:nth-child(4){grid-row:2;grid-column:3/span 2}
+.desk-grid.five-desks.horseshoe>.desk:nth-child(5){grid-row:2;grid-column:5/span 2}
+</style>
+<style>
+.desk-grid.five-desks.inverted-horseshoe>.desk:nth-child(1){grid-row:1;grid-column:1/span 2}
+.desk-grid.five-desks.inverted-horseshoe>.desk:nth-child(2){grid-row:1;grid-column:3/span 2}
+.desk-grid.five-desks.inverted-horseshoe>.desk:nth-child(3){grid-row:1;grid-column:5/span 2}
+.desk-grid.five-desks.inverted-horseshoe>.desk:nth-child(4){grid-row:2;grid-column:1/span 2}
+.desk-grid.five-desks.inverted-horseshoe>.desk:nth-child(5){grid-row:2;grid-column:5/span 2}
+</style>
+<style>
+@page { size: A4 landscape; margin: 8mm; }
+@media print {
+html,body { margin:0!important; padding:0!important; background:white!important; }
+#groupOutput { width:281mm!important; max-width:100%!important; margin:0!important; padding:0!important; }
+.room-scroll { overflow:visible!important; width:100%!important; }
+.room { box-sizing:border-box; width:100%!important; min-width:0!important; padding:48px 29px 22px 24px!important; break-inside:avoid; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+.room-grid { gap:6px!important; }
+.room-group { padding:3px!important; break-inside:avoid; }
+.room-group h3 { font-size:11px!important; margin:0 0 3px!important; padding:0!important; }
+.desk-grid { gap:3px!important; }
+.desk { min-height:32px!important; padding:3px 2px!important; line-height:1.1!important; }
+.desk strong { font-size:9px!important; line-height:1.1!important; }
+.desk .profile { font-size:8px!important; margin-top:2px!important; }
+.room-empty { min-height:0!important; }
+.room-board { top:4px!important; padding:3px!important; font-size:10px!important; }
+.room-teacher { top:25px!important; left:24px!important; padding:3px!important; font-size:9px!important; }
+.room-windows { top:48px!important; bottom:22px!important; width:16px!important; font-size:9px!important; }
+.room-door { width:24px!important; height:30px!important; font-size:7px!important; }
+.room-door.front { top:48px!important; } .room-door.back { bottom:22px!important; }
+.disc-legend { margin:0 0 5px!important; gap:4px!important; }
+.disc-legend span { font-size:9px!important; padding:2px 4px!important; }
+.shape-picker,.room-tools,.room-note { display:none!important; }
+}
 </style>
 </head>
 <body>
@@ -136,7 +220,7 @@ h2,h3{letter-spacing:1.2px;font-weight:400}
 <p class="hint">Required columns: Class, Index No., Full Name (or Name), Gender, Posting Group, DISC 1: My Top Trait, and DISC 2: Second Highest Trait. </p>
 <div id="dataStatus" class="status">Load the sample class or upload your student file to begin.</div>
 <div class="stats" id="stats"></div>
-<div class="tablewrap" style="margin-top:14px"><table><thead><tr><th>Class</th><th>Index No.</th><th>Full Name</th><th>Gender</th><th>Posting group</th><th>DISC 1</th><th>DISC 2</th></tr></thead><tbody id="studentRows"><tr><td colspan="7" class="hint">No student data loaded.</td></tr></tbody></table></div>
+<div class="tablewrap" style="margin-top:14px"><table><thead><tr><th>Class</th><th>Index No.</th><th>Full Name</th><th>Gender</th><th>Posting group</th><th>DISC 1</th><th>DISC 2</th></tr></thead><tbody id="studentRows"><tr><td colspan="7" class="hint">No student data loaded.</td></tr></tbody></table></div><button type="button" id="profileToggle" class="secondary" aria-expanded="false" aria-controls="studentRows" hidden style="margin:10px auto 0;display:none">View more ▾</button>
 </section>
 <section class="panel">
 <h2>2. Grouping settings</h2>
@@ -152,7 +236,7 @@ h2,h3{letter-spacing:1.2px;font-weight:400}
 </section>
 <section class="panel">
 <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">3. Generated groups</h2><div class="tabs"><button class="tab active" id="listTab">Group lists</button><button class="tab" id="seatTab">Seating layout</button></div></div>
-<div id="groupOutput" style="margin-top:14px"><div class="empty">Your generated groups will appear here.</div></div>
+<div class="view-switch"><button id="teacherView" class="active" aria-pressed="true">Teacher View</button><button id="studentView" aria-pressed="false">Student View</button></div><div id="groupOutput" style="margin-top:14px"><div class="empty">Your generated groups will appear here.</div></div>
 </section>
 
 </main>
@@ -165,7 +249,22 @@ const sample=[
 ["Haris Malik","Male","G3","S","C"],["Isabelle Goh","Female","G1","I","C"],["Jia Wei","Male","G2","C","I"],["Kavya Nair","Female","G3","D","I"],
 ["Lucas Chua","Male","G1","S","D"],["Mei Xuan","Female","G2","C","S"],["Nathaniel Ho","Male","G3","I","S"],["Olivia Teo","Female","G1","D","C"],
 ["Pravin Kumar","Male","G2","D","S"],["Qistina Noor","Female","G3","S","I"],["Ryan Tan","Male","G1","C","D"],["Sofia Chen","Female","G2","I","D"],
-["Taufik Ismail","Male","G3","S","C"],["Uma Devi","Female","G1","C","I"],["Vikram Das","Male","G2","I","C"]
+["Taufik Ismail","Male","G3","S","C"],["Uma Devi","Female","G1","C","I"],["Vikram Das","Male","G2","I","C"],
+["Hannah Seah", "Female", "G1", "D", "I"],
+["Adam Firdaus", "Male", "G2", "I", "S"],
+["Nur Aisyah", "Female", "G3", "S", "C"],
+["Benjamin Low", "Male", "G1", "C", "D"],
+["Rachel Ong", "Female", "G2", "D", "S"],
+["Arjun Menon", "Male", "G3", "I", "C"],
+["Siti Amirah", "Female", "G1", "S", "D"],
+["Marcus Tay", "Male", "G2", "C", "I"],
+["Natalie Yeo", "Female", "G3", "D", "C"],
+["Muhammad Irfan", "Male", "G1", "I", "D"],
+["Ananya Rao", "Female", "G2", "S", "I"],
+["Darren Quek", "Male", "G3", "C", "S"],
+["Joanne Chia", "Female", "G1", "D", "I"],
+["Isaac Leong", "Male", "G2", "I", "S"],
+["Zara Abdullah", "Female", "G3", "S", "C"]
  ].map((r,i)=>({name:r[0],gender:r[1],pg:r[2],d1:r[3],d2:r[4],cls:"1-1",indexNo:String(i+1),id:"S"+String(i+1).padStart(3,"0")}));
 function normGender(v){let s=String(v||"").trim().toLowerCase();if(["m","male","boy","boys"].includes(s))return "Male";if(["f","female","girl","girls"].includes(s))return "Female";return String(v||"Unspecified").trim()||"Unspecified"}
 function normTrait(v){
@@ -192,8 +291,11 @@ function cleanRows(rows){
   id:String(pickHeader(r,["Student ID","ID"])).trim()
  })).filter(s=>s.name);
 }
-function renderData(){
- $("studentRows").innerHTML=students.length?students.map(s=>`<tr><td>${esc(s.cls||"—")}</td><td>${esc(s.indexNo||"—")}</td><td>${esc(s.name)}</td><td>${esc(s.gender)}</td><td>${esc(s.pg)}</td><td>${traitLabel(s.d1)}</td><td>${traitLabel(s.d2)}</td></tr>`).join(""):'<tr><td colspan="7">No student data loaded.</td></tr>';
+let profilesExpanded=false;
+function renderData(reset=true){
+ if(reset)profilesExpanded=false;
+ $("studentRows").innerHTML=students.length?(profilesExpanded?students:students.slice(0,5)).map(s=>`<tr><td>${esc(s.cls||"—")}</td><td>${esc(s.indexNo||"—")}</td><td>${esc(s.name)}</td><td>${esc(s.gender)}</td><td>${esc(s.pg)}</td><td>${traitLabel(s.d1)}</td><td>${traitLabel(s.d2)}</td></tr>`).join(""):'<tr><td colspan="7">No student data loaded.</td></tr>';
+ const toggle=$("profileToggle");toggle.hidden=students.length<=5;toggle.style.display=students.length>5?"block":"none";toggle.setAttribute("aria-expanded",String(profilesExpanded));toggle.textContent=profilesExpanded?"Show fewer students ▴":`View ${students.length-5} more students ▾`;toggle.onclick=()=>{profilesExpanded=!profilesExpanded;renderData(false)};
  const genders=countBy(students,"gender"),pgs=new Set(students.map(s=>s.pg)).size;
  $("stats").innerHTML=`<div class="stat"><strong>${students.length}</strong><span>Students</span></div><div class="stat"><strong>${genders.Male||0} / ${genders.Female||0}</strong><span>Male / Female</span></div><div class="stat"><strong>${pgs}</strong><span>Posting groups</span></div><div class="stat"><strong>${new Set(students.map(s=>s.d1+s.d2).filter(x=>x.length===2)).size}</strong><span>DISC profiles represented</span></div>`;
 }
@@ -246,27 +348,81 @@ function groupSummary(g){
  const genders=countBy(g,"gender"),pgs=new Set(g.map(s=>s.pg)),profiles=new Set(g.map(s=>s.d1+s.d2).filter(x=>x.length===2));
  return `${genders.Male||0} male · ${genders.Female||0} female · ${pgs.size} posting groups · ${profiles.size} DISC profiles`;
 }
+let studentView=false;
+function setView(v){studentView=v;selectedDesk=null;document.body.classList.toggle("student-mode",v);for(const [id,active] of [["teacherView",!v],["studentView",v]]){$(id).classList.toggle("active",active);$(id).setAttribute("aria-pressed",String(active))}renderGroups()}
+$("teacherView").onclick=()=>setView(false);$("studentView").onclick=()=>setView(true);
+let roomCols=4, roomOrder=[], selectedDesk=null;
+const deskShapes=new WeakMap();
+const shapeOptions=[['standard','Standard',[[0,0],[1,0],[0,1],[1,1]]],['l-left','Vertical L',[[0,0],[0,1],[0,2],[1,2]]],['l-right','Mirrored vertical L',[[1,0],[1,1],[1,2],[0,2]]],['l-horizontal','Horizontal L',[[0,0],[0,1],[1,1],[2,1]]],['l-horizontal-mirror','Mirrored horizontal L',[[2,0],[0,1],[1,1],[2,1]]]];
+const fiveOptions=[['standard','3 front, 2 back',[[0,0],[1,0],[2,0],[.5,1],[1.5,1]]],['two-front','2 front, 3 back',[[.5,0],[1.5,0],[0,1],[1,1],[2,1]]],['horseshoe','Horseshoe (open towards whiteboard)',[[0,0],[2,0],[0,1],[1,1],[2,1]]],['inverted-horseshoe','Inverted horseshoe (open towards back)',[[0,0],[1,0],[2,0],[0,1],[2,1]]]];
+function optionsFor(i){return groups[i].length===5?fiveOptions:shapeOptions}
+function deskShape(i){const v=deskShapes.get(groups[i]);return optionsFor(i).some(o=>o[0]===v)?v:'standard'}
+function shapeIcon(o){const pts=o[2],mx=Math.max(...pts.map(p=>p[0])),my=Math.max(...pts.map(p=>p[1]));return `<svg viewBox="0 0 44 44" width="32" height="32" aria-hidden="true">${pts.map(([x,y])=>`<circle cx="${22+(x-mx/2)*12}" cy="${22+(y-my/2)*12}" r="4.5" fill="currentColor"/>`).join('')}</svg>`}
+function shapePicker(i,p){const opts=optionsFor(i),v=deskShape(i);return `<details class="shape-picker"><summary aria-label="Desk arrangement for group ${p+1}: ${opts.find(o=>o[0]===v)[1]}">${shapeIcon(opts.find(o=>o[0]===v))}<span aria-hidden="true">▾</span></summary><div class="shape-options">${opts.map(o=>`<button type="button" data-shape-group="${i}" data-desk-shape="${o[0]}" aria-label="${o[1]}" title="${o[1]}" aria-pressed="${v===o[0]}">${shapeIcon(o)}</button>`).join('')}</div></details>`}
+
+function resetRoom(){roomOrder=groups.map((_,i)=>i).sort((a,b)=>groups[a].length-groups[b].length);padRoom();selectedDesk=null}
+function padRoom(){const occupied=roomOrder.filter(i=>i!==null);roomOrder=[];for(let k=0;k<occupied.length;k+=roomCols){const row=occupied.slice(k,k+roomCols);const left=Math.floor((roomCols-row.length)/2);roomOrder.push(...Array(left).fill(null),...row,...Array(roomCols-row.length-left).fill(null))}}
+function renderRoom(){
+ if(roomOrder.filter(i=>i!==null).length!==groups.length)resetRoom();
+ $("groupOutput").innerHTML=`<div class="room-tools"><label>Group columns <select id="roomCols">${[4,5].map(n=>`<option ${n===roomCols?'selected':''}>${n}</option>`).join('')}</select></label><button class="secondary" id="resetRoom">Reset positions</button><button class="secondary" id="printRoom">Print seating plan</button></div><p class="room-note">Drag a group heading onto an empty position to move it, or onto another group to swap positions. Group numbers automatically follow classroom positions. Drag any student onto another student to swap seats or group membership. Click two student desks to swap students.</p>${studentView?'':`<div class="disc-legend"><span class="disc-D">D · Dominance</span><span class="disc-I">I · Influence</span><span class="disc-S">S · Steadiness</span><span class="disc-C">C · Compliance</span></div>`}<div class="room-scroll"><div class="room" style="--room-cols:${roomCols}"><div class="room-board">WHITEBOARD</div><div class="room-teacher">TEACHER'S DESK</div><div class="room-windows">WINDOWS</div><div class="room-door front">DOOR</div><div class="room-door back">DOOR</div><div class="room-grid" style="grid-template-columns:repeat(${roomCols},minmax(0,1fr))">${roomOrder.map((i,p)=>i===null?`<div class="room-empty" data-room-position="${p}">${studentView?'':`<span>+ Empty position ${p+1}</span>`}</div>`:`<div class="room-group" data-room-position="${p}"><h3 draggable="${!studentView}" data-group-handle="${p}">Group ${p+1}${studentView?'':' · ↕'}</h3><div class="desk-grid ${groups[i].length===5?'five-desks':''} ${deskShape(i)}">${groups[i].map((s,j)=>`<button type="button" class="desk ${studentView?'':'disc-'+s.d1} ${selectedDesk&&selectedDesk[0]===i&&selectedDesk[1]===j?'selected':''}" draggable="${!studentView}" data-group="${i}" data-seat="${j}"><strong>${esc(s.indexNo||'—')} – ${esc(s.name)}</strong>${studentView?'':`<span class="profile">${esc(s.pg)} · ${esc(s.d1||'—')}/${esc(s.d2||'—')}</span>`}</button>`).join('')}</div>${studentView?'':shapePicker(i,p)}</div>`).join('')}</div></div></div>`;
+ $("roomCols").onchange=e=>{roomCols=Number(e.target.value);padRoom();renderRoom()};$("resetRoom").onclick=()=>{resetRoom();renderRoom()};$("printRoom").onclick=()=>window.print();
+ $("groupOutput").querySelectorAll('[data-desk-shape]').forEach(el=>el.onclick=()=>{const i=+el.dataset.shapeGroup,v=el.dataset.deskShape;if(!studentView&&optionsFor(i).some(o=>o[0]===v)){deskShapes.set(groups[i],v);renderRoom()}});
+ if(!studentView){
+  let drag=null;
+  const output=$("groupOutput");
+  const clear=()=>output.querySelectorAll('.drop-target').forEach(e=>e.classList.remove('drop-target'));
+  output.querySelectorAll('[data-group-handle],[data-seat]').forEach(el=>{
+   el.ondragstart=e=>{drag=el.hasAttribute('data-seat')?{type:'seat',group:+el.dataset.group,seat:+el.dataset.seat}:{type:'group',position:+el.dataset.groupHandle};e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',JSON.stringify(drag));e.stopPropagation()};
+   el.ondragend=()=>{drag=null;clear()};
+  });
+  output.querySelectorAll('[data-room-position],[data-seat]').forEach(el=>{
+   const valid=()=>drag&&(drag.type==='group'?el.hasAttribute('data-room-position'):el.hasAttribute('data-seat'));
+   el.ondragover=e=>{if(!valid())return;e.preventDefault();e.stopPropagation();e.dataTransfer.dropEffect='move';clear();el.classList.add('drop-target')};
+   el.ondragleave=e=>{if(!el.contains(e.relatedTarget))el.classList.remove('drop-target')};
+   el.ondrop=e=>{if(!valid())return;e.preventDefault();e.stopPropagation();if(drag.type==='group'){let a=drag.position,b=+el.dataset.roomPosition;[roomOrder[a],roomOrder[b]]=[roomOrder[b],roomOrder[a]]}else{swapStudents(drag.group,drag.seat,+el.dataset.group,+el.dataset.seat)}drag=null;selectedDesk=null;clear();renderRoom()};
+  });
+ }
+ $("groupOutput").querySelectorAll('[data-seat]').forEach(el=>el.onclick=()=>{if(studentView)return;let i=Number(el.dataset.group),j=Number(el.dataset.seat);if(selectedDesk){swapStudents(selectedDesk[0],selectedDesk[1],i,j);selectedDesk=null}else selectedDesk=[i,j];renderRoom()});
+}
+function swapStudents(a,i,b,j){if(studentView||!groups[a]?.[i]||!groups[b]?.[j])return;[groups[a][i],groups[b][j]]=[groups[b][j],groups[a][i]];}
+function bindListSwaps(){
+ if(studentView)return;
+ let source=null;const output=$("groupOutput");
+ const clear=()=>output.querySelectorAll('.drop-target').forEach(el=>el.classList.remove('drop-target'));
+ output.querySelectorAll('[data-list-seat]').forEach(el=>{
+ const a=+el.dataset.group,i=+el.dataset.listSeat;
+ el.ondragstart=e=>{source=[a,i];e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',JSON.stringify(source))};
+ el.ondragend=()=>{source=null;clear()};
+ el.ondragover=e=>{if(!source)return;e.preventDefault();clear();el.classList.add('drop-target')};
+ el.ondragleave=()=>el.classList.remove('drop-target');
+ el.ondrop=e=>{if(!source)return;e.preventDefault();swapStudents(...source,a,i);source=null;selectedDesk=null;clear();renderGroups()};
+ const select=()=>{if(selectedDesk){swapStudents(...selectedDesk,a,i);selectedDesk=null}else selectedDesk=[a,i];renderGroups()};
+ el.onclick=select;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select()}};
+ });
+}
 function renderGroups(){
  if(!groups.length){$("groupOutput").innerHTML='<div class="empty">Your generated groups will appear here.</div>';return}
  if(showSeats){
-  $("groupOutput").innerHTML='<div class="seating">'+groups.map((g,i)=>`<div class="seatgroup"><h3><span>Group ${i+1}</span><span class="pill">${g.length} seats</span></h3>${g.map((s,j)=>`<div class="seatstudent"><strong>Seat ${j+1} · ${esc(s.name)}</strong><br><span style="color:#637487">${esc(s.gender)} · ${esc(s.pg)} · DISC ${traitLabel(s.d1)} / ${traitLabel(s.d2)}</span></div>`).join("")}</div>`).join("")+'</div>';
+  renderRoom();
  }else{
-  $("groupOutput").innerHTML='<div class="groups">'+groups.map((g,i)=>`<div class="group"><div class="grouphead"><span>Group ${i+1}</span><span class="pill">${g.length} students</span></div>${g.map(s=>`<div class="student"><div><strong>${esc(s.name)}</strong><small>${esc(s.gender)} · ${esc(s.pg)}</small></div><span class="traits">${(s.d1||"—")} / ${(s.d2||"—")}</span></div>`).join("")}<div class="groupfoot">${groupSummary(g)}</div></div>`).join("")+'</div>';
+  $("groupOutput").innerHTML=(studentView?'':'<p class="room-note">Drag a student onto another student, or click two students, to swap group membership or seats.</p><div class="disc-legend"><span class="disc-D">D · Dominance</span><span class="disc-I">I · Influence</span><span class="disc-S">S · Steadiness</span><span class="disc-C">C · Compliance</span></div>')+'<div class="groups">'+roomOrder.map((original,i)=>original===null?null:{g:groups[original],i}).filter(Boolean).map(({g,i})=>`<div class="group"><div class="grouphead"><span>Group ${i+1}</span><span class="pill">${g.length} students</span></div>${g.map((s,j)=>`<div class="student ${studentView?'':'disc-'+s.d1} ${selectedDesk&&selectedDesk[0]===roomOrder[i]&&selectedDesk[1]===j?'swap-selected':''}" ${studentView?'':`draggable="true" tabindex="0" role="button" data-group="${roomOrder[i]}" data-list-seat="${j}"`}><div><strong>${esc(s.indexNo||"—")} – ${esc(s.name)}</strong>${studentView?"":`<small>${esc(s.gender)} · ${esc(s.pg)}</small>`}</div>${studentView?"":`<span class="traits">${(s.d1||"—")} / ${(s.d2||"—")}</span>`}</div>`).join("")}${studentView?"":`<div class="groupfoot">${groupSummary(g)}</div>`}</div>`).join("")+'</div>';
+  bindListSwaps();
  }
 }
 function generate(){
  if(students.length<1){$("groupStatus").textContent="Load student data before generating groups.";return}
  if(students.length<4){$("groupStatus").textContent="At least four students are recommended. The app will create one smaller group for this sample.";groups=[students.slice()]}
  else groups=makeGroups();
+ resetRoom();
  showSeats=false;$("listTab").classList.add("active");$("seatTab").classList.remove("active");renderGroups();
  $("regenerateBtn").disabled=false;$("exportXlsxBtn").disabled=false;$("exportCsvBtn").disabled=false;
  const sizes=groups.map(g=>g.length);$("groupStatus").className="status";
  $("groupStatus").textContent=`Created ${groups.length} groups (${sizes.filter(x=>x===4).length} groups of 4${sizes.some(x=>x===5)?`, ${sizes.filter(x=>x===5).length} groups of 5`:""}). Review the balance and make teacher-led adjustments if needed.`;
 }
-function toRows(){return groups.flatMap((g,i)=>g.map((s,j)=>({"Group":`Group ${i+1}`,"Seat":j+1,"Class":s.cls,"Index No.":s.indexNo,"Full Name":s.name,"Gender":s.gender,"Posting Group":s.pg,"DISC 1: My Top Trait":traitLabel(s.d1),"DISC 2: Second Highest Trait":traitLabel(s.d2)})))}
+function toRows(){return roomOrder.map(original=>original===null?[]:groups[original]).flatMap((g,i)=>g.map((s,j)=>({"Group":`Group ${i+1}`,"Classroom Position":i+1,"Seat":j+1,"Class":s.cls,"Index No.":s.indexNo,"Full Name":s.name,"Gender":s.gender,"Posting Group":s.pg,"DISC 1: My Top Trait":traitLabel(s.d1),"DISC 2: Second Highest Trait":traitLabel(s.d2)})))}
 function download(name,content,type){let blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
 function csv(rows){let keys=Object.keys(rows[0]||{});return [keys,...rows.map(r=>keys.map(k=>r[k]??""))].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\r\n")}
-$("sampleBtn").onclick=()=>{students=sample.map(s=>({...s}));groups=[];renderData();setStatus("Sample class loaded: 23 fictional students with both DISC traits. Generate groups to see the output.");$("groupStatus").textContent="Ready to generate.";$("groupOutput").innerHTML='<div class="empty">Select Generate groups to create your group lists and seating layout.</div>'};
+$("sampleBtn").onclick=()=>{students=sample.map(s=>({...s}));groups=[];renderData();setStatus("Sample class loaded: 38 fictional students with both DISC traits. Generate groups to see the output.");$("groupStatus").textContent="Ready to generate.";$("groupOutput").innerHTML='<div class="empty">Select Generate groups to create your group lists and seating layout.</div>'};
 $("clearBtn").onclick=()=>{students=[];groups=[];renderData();setStatus("Student data cleared.");$("groupOutput").innerHTML='<div class="empty">Your generated groups will appear here.</div>';$("groupStatus").textContent="Waiting for student data.";$("regenerateBtn").disabled=$("exportXlsxBtn").disabled=$("exportCsvBtn").disabled=true};
 $("templateBtn").onclick=()=>download("student_grouping_template.csv",'Class,Index No.,Full Name,Gender,Posting Group,DISC 1: My Top Trait,DISC 2: Second Highest Trait\\r\\n1-1,1,Example Student,Female,G1,Influence,Compliance\\r\\n',"text/csv;charset=utf-8");
 $("fileInput").onchange=async e=>{
@@ -297,7 +453,7 @@ $("exportXlsxBtn").onclick=()=>{
  if(!groups.length)return;
  if(!window.XLSX){$("groupStatus").className="status warn";$("groupStatus").textContent="Excel export needs an internet connection to load the spreadsheet library. Use Export CSV instead.";return}
  const wb=XLSX.utils.book_new(),rows=toRows(),ws=XLSX.utils.json_to_sheet(rows);XLSX.utils.book_append_sheet(wb,ws,"Group Lists");
- const seatRows=groups.flatMap((g,i)=>g.map((s,j)=>({"Group":`Group ${i+1}`,"Seat":j+1,"Class":s.cls,"Index No.":s.indexNo,"Full Name":s.name,"Gender":s.gender,"Posting Group":s.pg,"Dominant DISC trait":traitLabel(s.d1)})));
+ const seatRows=roomOrder.map(original=>original===null?[]:groups[original]).flatMap((g,i)=>g.map((s,j)=>({"Group":`Group ${i+1}`,"Classroom Position":i+1,"Seat":j+1,"Class":s.cls,"Index No.":s.indexNo,"Full Name":s.name,"Gender":s.gender,"Posting Group":s.pg,"Dominant DISC trait":traitLabel(s.d1)})));
  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(seatRows),"Seating Plan");XLSX.writeFile(wb,"student_grouping_and_seating_plan.xlsx");
 };
 </script>
