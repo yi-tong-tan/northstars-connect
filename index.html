@@ -117,7 +117,8 @@ h2,h3{letter-spacing:1.2px;font-weight:400}
 
 .room-scroll{overflow:auto}.room{position:relative;min-width:650px;border:2px solid #173d80;background:#faf8f3;padding:110px 48px 65px 45px;border-radius:5px}.room-board{position:absolute;top:12px;left:32%;width:43%;background:white;border:1px solid #173d80;text-align:center;padding:8px}.room-teacher{position:absolute;top:53px;left:45px;background:#eee2ca;border:1px solid #b49a68;padding:10px;font-size:12px}.room-windows{position:absolute;left:0;top:110px;bottom:65px;width:23px;background:repeating-linear-gradient(to bottom,#cce6f4 0 45px,#faf8f3 45px 65px);writing-mode:vertical-rl;text-align:center;color:#173d80;font-size:12px}.room-door{position:absolute;right:0;width:39px;height:48px;border:1px solid #b49a68;border-radius:0 0 0 40px;background:white;font-size:10px;display:grid;place-items:center}.room-door.front{top:8px}.room-door.back{bottom:8px}.room-grid{display:grid;gap:22px 18px}.room-group{min-width:0;border:1px dashed #b7c2d2;padding:8px;border-radius:5px;background:#f1f4f8}.room-group h3{margin:0 0 7px;text-align:center;font-size:15px}.desk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.desk{background:white;border:1px solid #a9b7ca;border-radius:3px;padding:6px 4px;min-height:62px;overflow-wrap:anywhere;font-size:11px;color:#173d80;cursor:pointer}.desk:last-child:nth-child(odd){grid-column:1/-1;width:50%;justify-self:center}.desk strong{display:block;font-size:12px}.desk.selected,.room-group.selected{outline:3px solid #c92840}.room-group select{width:100%;font-size:11px;margin-top:6px}.room-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.room-tools select{width:auto}.room-tools label{font-size:13px}.room-note{font-size:12px;color:#53617a}@media print{body *{visibility:hidden}#groupOutput,#groupOutput *{visibility:visible}#groupOutput{position:absolute;left:0;top:0;width:100%}.room-tools,.room-note,.room-group select{display:none!important}.room{min-width:0;break-inside:avoid}.room-scroll{overflow:visible}.desk{font-size:9px}.room-grid{gap:8px}}
 
-.desk,.desk:hover,.desk:focus,.desk:active{background:#fff!important;color:#17243b!important;box-shadow:none;text-align:center;white-space:normal;line-height:1.3;min-height:76px;padding:8px 5px;letter-spacing:normal;text-transform:none}.desk strong{color:#17243b!important;font-family:Outfit,Arial,sans-serif;font-size:13px;font-weight:600;white-space:normal;overflow-wrap:anywhere}.desk .profile{display:block;color:#53617a!important;font-size:11px;margin-top:4px}.room{min-width:calc(var(--room-cols,3) * 205px + 100px)}.student-mode main>section:not(:last-child){display:none}.student-mode .room-note,.student-mode .room-group select,.student-mode #resetRoom,.student-mode #roomCols,.student-mode .room-tools label{display:none}.student-mode .desk{cursor:default}.student-mode .desk.selected{outline:none}.view-switch{margin-top:10px;display:flex;gap:8px;align-items:center}.view-switch button{color:#173d80!important;background:#fff!important;border:1px solid #173d80}.view-switch button.active{color:white!important;background:#173d80!important}@media print{.view-switch{display:none!important}.room{min-width:0!important}.desk strong{font-size:10px}}
+.desk,.desk:hover,.desk:focus,.desk:active{background:#fff!important;color:#17243b!important;box-shadow:none;text-align:center;white-space:normal;line-height:1.3;min-height:76px;padding:8px 5px;letter-spacing:normal;text-transform:none}.desk strong{color:#17243b!important;font-family:Outfit,Arial,sans-serif;font-size:13px;font-weight:600;white-space:normal;overflow-wrap:anywhere}.desk .profile{display:block;color:#53617a!important;font-size:11px;margin-top:4px}.room{min-width:calc(var(--room-cols,3) * 205px + 100px)}.student-mode main>section:not(:last-child){display:block}
+.student-mode .tablewrap th:nth-child(n+5),.student-mode #studentRows td:nth-child(n+5){display:none}.student-mode .room-note,.student-mode .room-group select,.student-mode #resetRoom,.student-mode #roomCols,.student-mode .room-tools label{display:none}.student-mode .desk{cursor:default}.student-mode .desk.selected{outline:none}.view-switch{margin-top:10px;display:flex;gap:8px;align-items:center}.view-switch button{color:#173d80!important;background:#fff!important;border:1px solid #173d80}.view-switch button.active{color:white!important;background:#173d80!important}@media print{.view-switch{display:none!important}.room{min-width:0!important}.desk strong{font-size:10px}}
 
 .disc-legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.disc-legend span{padding:5px 9px;border-radius:5px;color:#17243b;border:1px solid;font-size:12px}.disc-D{--disc-bg:#fce1e4;--disc-border:#d94b55}.disc-I{--disc-bg:#fff3cd;--disc-border:#d5a321}.disc-S{--disc-bg:#e0f3e5;--disc-border:#36a269}.disc-C{--disc-bg:#dfebfc;--disc-border:#3976c5}.desk[class*="disc-"],.disc-legend span{background:var(--disc-bg)!important;border-color:var(--disc-border)!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.student-mode .desk{background:white!important;border-color:#a9b7ca!important}
 </style>
@@ -199,7 +200,35 @@ html,body { margin:0!important; padding:0!important; background:white!important;
 .shape-picker,.room-tools,.room-note { display:none!important; }
 }
 </style>
-</head>
+<style>.view-switch button{display:inline-flex;align-items:center;justify-content:center;gap:7px}.view-switch button svg{width:19px;height:19px;flex-shrink:0}</style>
+<style>#printRoom,#downloadRoomDoc{display:inline-flex;align-items:center;justify-content:center;gap:7px}#printRoom svg,#downloadRoomDoc svg{width:18px;height:18px;flex:none}@media print{#printRoom,#downloadRoomDoc{display:none!important}}</style>
+<style>#regenerateBtn,#resetRoom{display:inline-flex;align-items:center;justify-content:center;gap:7px}#regenerateBtn svg,#resetRoom svg{width:18px;height:18px;flex:none}.student-mode #resetRoom{display:none}@media print{#regenerateBtn,#resetRoom{display:none!important}}</style>
+<style>.history-tools{display:flex;gap:8px;align-items:center}.history-tools button{display:inline-flex;align-items:center;gap:6px}.history-tools svg{width:18px;height:18px}.student-mode .history-tools{display:none!important}@media print{.history-tools{display:none!important}}</style><style>
+@media screen {
+.room-scroll{width:100%;max-width:100%;min-width:0;overflow:visible;container-type:inline-size}
+.room{width:100%;max-width:100%;min-width:0!important;padding:clamp(65px,9cqw,110px) clamp(13px,3.5cqw,48px) clamp(30px,5cqw,65px) clamp(13px,3.5cqw,45px)}
+.room-grid{gap:clamp(3px,1.2cqw,18px);min-width:0}
+.room-group{padding:clamp(2px,.55cqw,8px);min-width:0}
+.room-group h3{font-size:clamp(8px,1.25cqw,15px);overflow-wrap:anywhere}
+.desk-grid{gap:clamp(1px,.3cqw,4px);min-width:0}
+.room .desk{min-width:0;max-width:100%;padding:clamp(1px,.35cqw,5px);min-height:clamp(34px,6cqw,76px);overflow-wrap:anywhere;letter-spacing:normal}
+.room .desk strong{font-size:clamp(6px,calc(4px + 2.8cqw / var(--room-cols,4)),13px);overflow-wrap:anywhere}
+.room .desk .profile{font-size:clamp(6px,.9cqw,11px);overflow-wrap:anywhere}
+.room-board{font-size:clamp(8px,1.2cqw,15px);padding:4px}
+.room-teacher{left:clamp(13px,3.5cqw,45px);top:clamp(32px,4.5cqw,53px);font-size:clamp(7px,1cqw,12px);padding:4px}
+.room-windows{width:clamp(9px,1.8cqw,23px);top:clamp(65px,9cqw,110px);bottom:clamp(30px,5cqw,65px);font-size:clamp(6px,.9cqw,12px)}
+.room-door{width:clamp(12px,3cqw,39px);height:clamp(22px,4cqw,48px);font-size:clamp(5px,.8cqw,10px)}
+.room-empty{min-width:0;min-height:clamp(40px,10cqw,120px)}
+.shape-picker{min-width:0}.shape-picker summary{gap:2px;min-width:0}.shape-picker svg{max-width:100%}.shape-options button{min-width:0;max-width:100%}
+}
+</style>
+<style>
+.room-flipped{transform:rotate(180deg)}
+.room-flipped .room-group,.room-flipped .room-empty,.room-flipped .room-board,.room-flipped .room-teacher,.room-flipped .room-windows,.room-flipped .room-door{transform:rotate(180deg)}
+.room-flipped .desk-grid{transform:rotate(180deg)}
+.room-flipped .desk-grid>.desk{transform:rotate(180deg)}
+#flipRoom[aria-pressed="true"]{background:#173d80!important;color:white!important}
+</style><style>@media screen{#flipRoom{display:inline-flex;align-items:center;justify-content:center;gap:7px}#flipRoom svg{width:18px;height:18px;flex:none}}</style></head>
 <body>
 <header class="hero">
   <div class="hero-inner">
@@ -231,12 +260,12 @@ html,body { margin:0!important; padding:0!important; background:white!important;
 <div class="field"><label>DISC variety</label><select id="discWeight"><option value="high" selected>Maximum variety (high)</option><option value="medium">Medium priority</option><option value="low">Low priority</option></select></div>
 </div>
 <p class="hint">The generator aims for groups of four and uses groups of five when class size makes that the fairest practical arrangement. Both DISC 1 and DISC 2 are used to encourage a wider range of profiles in each group. DISC is a reflection tool, not a measure of ability or a fixed label.</p>
-<div class="toolbar" style="margin-top:14px"><button id="generateBtn">Generate groups</button><button class="secondary" id="regenerateBtn" disabled>Try another arrangement</button><button class="secondary" id="exportXlsxBtn" disabled>Export Excel</button><button class="secondary" id="exportCsvBtn" disabled>Export CSV</button></div>
+<div class="toolbar" style="margin-top:14px"><button id="generateBtn">Generate groups</button><button class="secondary" id="regenerateBtn" disabled><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3c5 0 7 10 12 10h3m-4-4 4 4-4 4M3 17h3c5 0 7-10 12-10h3m-4-4 4 4-4 4"/></svg>Try another arrangement</button><button class="secondary" id="exportXlsxBtn" disabled>Export Excel</button><button class="secondary" id="exportCsvBtn" disabled>Export CSV</button></div>
 <div id="groupStatus" class="status warn">Waiting for student data.</div>
 </section>
 <section class="panel">
-<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">3. Generated groups</h2><div class="tabs"><button class="tab active" id="listTab">Group lists</button><button class="tab" id="seatTab">Seating layout</button></div></div>
-<div class="view-switch"><button id="teacherView" class="active" aria-pressed="true">Teacher View</button><button id="studentView" aria-pressed="false">Student View</button></div><div id="groupOutput" style="margin-top:14px"><div class="empty">Your generated groups will appear here.</div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">3. Generated groups</h2><div class="tabs"><button class="tab active" id="listTab">Group lists</button><button class="tab" id="seatTab">Seating layout</button></div><div class="history-tools"><button type="button" class="secondary" id="undoHistory" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12"/></svg>Undo</button><button type="button" class="secondary" id="redoHistory" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12"/></svg>Redo</button></div></div>
+<div class="view-switch"><button id="teacherView" class="active" aria-pressed="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v12H3zM12 15v6M8 21h8M7 7h10M7 11h6"/></svg>Teacher View</button><button id="studentView" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 10-5 10 5-10 5-10-5zM6 12v5c3 3 9 3 12 0v-5M22 10v7"/></svg>Student View</button></div><div id="groupOutput" style="margin-top:14px"><div class="empty">Your generated groups will appear here.</div></div>
 </section>
 
 </main>
@@ -244,27 +273,43 @@ html,body { margin:0!important; padding:0!important; background:white!important;
 const $=id=>document.getElementById(id);
 let students=[], groups=[], showSeats=false, seed=1;
 const sample=[
-["Alicia Lim","Female","G1","I","S"],["Amir Rahman","Male","G2","D","I"],["Brandon Lee","Male","G3","C","S"],["Cheryl Tan","Female","G1","S","C"],
-["Danish Koh","Male","G1","I","D"],["Ethan Ng","Male","G2","S","I"],["Farah Aziz","Female","G3","C","D"],["Grace Wong","Female","G2","D","S"],
-["Haris Malik","Male","G3","S","C"],["Isabelle Goh","Female","G1","I","C"],["Jia Wei","Male","G2","C","I"],["Kavya Nair","Female","G3","D","I"],
-["Lucas Chua","Male","G1","S","D"],["Mei Xuan","Female","G2","C","S"],["Nathaniel Ho","Male","G3","I","S"],["Olivia Teo","Female","G1","D","C"],
-["Pravin Kumar","Male","G2","D","S"],["Qistina Noor","Female","G3","S","I"],["Ryan Tan","Male","G1","C","D"],["Sofia Chen","Female","G2","I","D"],
-["Taufik Ismail","Male","G3","S","C"],["Uma Devi","Female","G1","C","I"],["Vikram Das","Male","G2","I","C"],
-["Hannah Seah", "Female", "G1", "D", "I"],
-["Adam Firdaus", "Male", "G2", "I", "S"],
-["Nur Aisyah", "Female", "G3", "S", "C"],
-["Benjamin Low", "Male", "G1", "C", "D"],
-["Rachel Ong", "Female", "G2", "D", "S"],
-["Arjun Menon", "Male", "G3", "I", "C"],
-["Siti Amirah", "Female", "G1", "S", "D"],
-["Marcus Tay", "Male", "G2", "C", "I"],
-["Natalie Yeo", "Female", "G3", "D", "C"],
-["Muhammad Irfan", "Male", "G1", "I", "D"],
+["Alicia Lim", "Female", "G1", "I", "S"],
 ["Ananya Rao", "Female", "G2", "S", "I"],
-["Darren Quek", "Male", "G3", "C", "S"],
+["Cheryl Tan", "Female", "G1", "S", "C"],
+["Farah Aziz", "Female", "G3", "C", "D"],
+["Grace Wong", "Female", "G2", "D", "S"],
+["Hannah Seah", "Female", "G1", "D", "I"],
+["Isabelle Goh", "Female", "G1", "I", "C"],
 ["Joanne Chia", "Female", "G1", "D", "I"],
-["Isaac Leong", "Male", "G2", "I", "S"],
-["Zara Abdullah", "Female", "G3", "S", "C"]
+["Kavya Nair", "Female", "G3", "D", "I"],
+["Mei Xuan", "Female", "G2", "C", "S"],
+["Natalie Yeo", "Female", "G3", "D", "C"],
+["Nur Aisyah", "Female", "G3", "S", "C"],
+["Olivia Teo", "Female", "G1", "D", "C"],
+["Qistina Noor", "Female", "G3", "S", "I"],
+["Rachel Ong", "Female", "G2", "D", "S"],
+["Siti Amirah", "Female", "G1", "S", "D"],
+["Sofia Chen", "Female", "G2", "I", "D"],
+["Uma Devi", "Female", "G1", "C", "I"],
+["Adam Firdaus", "Male", "G2", "I", "S"],
+["Amir Rahman", "Male", "G2", "D", "I"],
+["Arjun Menon", "Male", "G3", "I", "C"],
+["Benjamin Low", "Male", "G1", "C", "D"],
+["Brandon Lee", "Male", "G3", "C", "S"],
+["Danish Koh", "Male", "G1", "I", "D"],
+["Darren Quek", "Male", "G3", "C", "S"],
+["Ethan Ng", "Male", "G2", "S", "I"],
+["Haris Malik", "Male", "G3", "S", "C"],
+["Jia Wei", "Male", "G2", "C", "I"],
+["Lucas Chua", "Male", "G1", "S", "D"],
+["Marcus Tay", "Male", "G2", "C", "I"],
+["Muhammad Irfan", "Male", "G1", "I", "D"],
+["Nathaniel Ho", "Male", "G3", "I", "S"],
+["Pravin Kumar", "Male", "G2", "D", "S"],
+["Ryan Tan", "Male", "G1", "C", "D"],
+["Taufik Ismail", "Male", "G3", "S", "C"],
+["Vikram Das", "Male", "G2", "I", "C"]
+ 
  ].map((r,i)=>({name:r[0],gender:r[1],pg:r[2],d1:r[3],d2:r[4],cls:"1-1",indexNo:String(i+1),id:"S"+String(i+1).padStart(3,"0")}));
 function normGender(v){let s=String(v||"").trim().toLowerCase();if(["m","male","boy","boys"].includes(s))return "Male";if(["f","female","girl","girls"].includes(s))return "Female";return String(v||"Unspecified").trim()||"Unspecified"}
 function normTrait(v){
@@ -353,20 +398,46 @@ function setView(v){studentView=v;selectedDesk=null;document.body.classList.togg
 $("teacherView").onclick=()=>setView(false);$("studentView").onclick=()=>setView(true);
 let roomCols=4, roomOrder=[], selectedDesk=null;
 const deskShapes=new WeakMap();
+const undoStack=[],redoStack=[];
+function snapshot(){return {groups:groups.map(g=>g.slice()),order:roomOrder.slice(),cols:roomCols,shapes:groups.map((g,i)=>deskShape(i)),status:$("groupStatus").textContent};}
+function syncHistory(){ $("undoHistory").disabled=studentView||!undoStack.length;$("redoHistory").disabled=studentView||!redoStack.length; }
+function recordHistory(){if(studentView||!groups.length)return;undoStack.push(snapshot());if(undoStack.length>100)undoStack.shift();redoStack.length=0;syncHistory();}
+function clearHistory(){undoStack.length=redoStack.length=0;syncHistory();}
+function restoreHistory(s){groups=s.groups.map(g=>g.slice());roomOrder=s.order.slice();roomCols=s.cols;groups.forEach((g,i)=>deskShapes.set(g,s.shapes[i]));selectedDesk=null;$("groupStatus").textContent=s.status;renderGroups();syncHistory();}
+function travelHistory(from,to){if(studentView||!from.length)return;to.push(snapshot());restoreHistory(from.pop());}
+$("undoHistory").onclick=()=>travelHistory(undoStack,redoStack);
+$("redoHistory").onclick=()=>travelHistory(redoStack,undoStack);
+
 const shapeOptions=[['standard','Standard',[[0,0],[1,0],[0,1],[1,1]]],['l-left','Vertical L',[[0,0],[0,1],[0,2],[1,2]]],['l-right','Mirrored vertical L',[[1,0],[1,1],[1,2],[0,2]]],['l-horizontal','Horizontal L',[[0,0],[0,1],[1,1],[2,1]]],['l-horizontal-mirror','Mirrored horizontal L',[[2,0],[0,1],[1,1],[2,1]]]];
 const fiveOptions=[['standard','3 front, 2 back',[[0,0],[1,0],[2,0],[.5,1],[1.5,1]]],['two-front','2 front, 3 back',[[.5,0],[1.5,0],[0,1],[1,1],[2,1]]],['horseshoe','Horseshoe (open towards whiteboard)',[[0,0],[2,0],[0,1],[1,1],[2,1]]],['inverted-horseshoe','Inverted horseshoe (open towards back)',[[0,0],[1,0],[2,0],[0,1],[2,1]]]];
 function optionsFor(i){return groups[i].length===5?fiveOptions:shapeOptions}
 function deskShape(i){const v=deskShapes.get(groups[i]);return optionsFor(i).some(o=>o[0]===v)?v:'standard'}
-function shapeIcon(o){const pts=o[2],mx=Math.max(...pts.map(p=>p[0])),my=Math.max(...pts.map(p=>p[1]));return `<svg viewBox="0 0 44 44" width="32" height="32" aria-hidden="true">${pts.map(([x,y])=>`<circle cx="${22+(x-mx/2)*12}" cy="${22+(y-my/2)*12}" r="4.5" fill="currentColor"/>`).join('')}</svg>`}
+function shapeIcon(o){const pts=o[2],mx=Math.max(...pts.map(p=>p[0])),my=Math.max(...pts.map(p=>p[1]));return `<svg style="transform:rotate(${roomFlipped?180:0}deg)" viewBox="0 0 44 44" width="32" height="32" aria-hidden="true">${pts.map(([x,y])=>`<circle cx="${22+(x-mx/2)*12}" cy="${22+(y-my/2)*12}" r="4.5" fill="currentColor"/>`).join('')}</svg>`}
 function shapePicker(i,p){const opts=optionsFor(i),v=deskShape(i);return `<details class="shape-picker"><summary aria-label="Desk arrangement for group ${p+1}: ${opts.find(o=>o[0]===v)[1]}">${shapeIcon(opts.find(o=>o[0]===v))}<span aria-hidden="true">▾</span></summary><div class="shape-options">${opts.map(o=>`<button type="button" data-shape-group="${i}" data-desk-shape="${o[0]}" aria-label="${o[1]}" title="${o[1]}" aria-pressed="${v===o[0]}">${shapeIcon(o)}</button>`).join('')}</div></details>`}
 
 function resetRoom(){roomOrder=groups.map((_,i)=>i).sort((a,b)=>groups[a].length-groups[b].length);padRoom();selectedDesk=null}
 function padRoom(){const occupied=roomOrder.filter(i=>i!==null);roomOrder=[];for(let k=0;k<occupied.length;k+=roomCols){const row=occupied.slice(k,k+roomCols);const left=Math.floor((roomCols-row.length)/2);roomOrder.push(...Array(left).fill(null),...row,...Array(roomCols-row.length-left).fill(null))}}
+function downloadRoomDoc(){
+ const colors={D:'#FCE1E4',I:'#FFF3CD',S:'#E0F3E5',C:'#DFEBFC'};
+ const cellWidth=Math.floor(690/roomCols);
+ function groupTable(i,p){
+  if(i===null)return '&nbsp;';
+  const originalPts=optionsFor(i).find(o=>o[0]===deskShape(i))[2], mx=Math.max(...originalPts.map(q=>q[0])), my=Math.max(...originalPts.map(q=>q[1])), pts=roomFlipped?originalPts.map(([x,y])=>[mx-x,my-y]):originalPts, cols=2*(Math.max(...pts.map(q=>q[0]))+1), rows=1+Math.max(...pts.map(q=>q[1]));
+  let body='';
+  for(let y=0;y<rows;y++){body+='<tr>';for(let x=0;x<cols;){const j=pts.findIndex(q=>q[0]*2===x&&q[1]===y);if(j>=0&&groups[i][j]){const s=groups[i][j];body+=`<td colspan="2" width="${Math.floor((cellWidth-10)*2/cols)}" style="border:1px solid #9aa9bd;background:${studentView?'#ffffff':colors[s.d1]||'#ffffff'};padding:3pt;text-align:center;vertical-align:middle;height:27pt;font-size:8pt"><b>${esc(s.indexNo||'—')} – ${esc(s.name)}</b>${studentView?'':`<br>${esc(s.pg)} · ${esc(s.d1||'—')}/${esc(s.d2||'—')}`}</td>`;x+=2}else{body+=`<td width="${Math.floor((cellWidth-10)/cols)}">&nbsp;</td>`;x++}}body+='</tr>'}
+  return `<p style="text-align:center;font-size:10pt;margin:3pt"><b>Group ${p+1}</b></p><table cellspacing="2" cellpadding="0" style="width:100%;table-layout:fixed">${body}</table>`;
+ }
+ let layout='';for(let k=0;k<roomOrder.length;k+=roomCols){layout+='<tr>';for(let c=0;c<roomCols;c++){const p=roomFlipped?roomOrder.length-1-(k+c):k+c;layout+=`<td width="${cellWidth}" style="vertical-align:top;padding:4pt;border:1px solid #e0e5ed">${groupTable(roomOrder[p]??null,p)}</td>`}layout+='</tr>'}
+ const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>@page Section1{size:841.9pt 595.3pt;mso-page-orientation:landscape;margin:22.7pt}div.Section1{page:Section1}body{font-family:Arial,sans-serif;color:#173d80;font-size:9pt}table{border-collapse:collapse}tr{page-break-inside:avoid}</style><style>.history-tools{display:flex;gap:8px;align-items:center}.history-tools button{display:inline-flex;align-items:center;gap:6px}.history-tools svg{width:18px;height:18px}.student-mode .history-tools{display:none!important}@media print{.history-tools{display:none!important}}</style></head><body><div class="Section1"><h2 style="text-align:center;margin:0 0 5pt">North Stars Connect — Seating Plan</h2>${roomFlipped?'':`<p style="text-align:center;border:1px solid #173d80;padding:4pt;margin:0 0 4pt"><b>WHITEBOARD</b></p><table width="100%"><tr><td>TEACHER'S DESK</td><td align="right">DOOR</td></tr></table>`}<table width="100%"><tr><td width="35" style="vertical-align:middle;font-size:8pt">${roomFlipped?'DOOR':'WINDOWS'}</td><td><table width="100%" cellspacing="0" cellpadding="0" style="table-layout:fixed">${layout}</table></td><td width="30" style="vertical-align:bottom;font-size:8pt">${roomFlipped?'WINDOWS':'DOOR'}</td></tr></table>${roomFlipped?`<table width="100%"><tr><td>DOOR</td><td align="right">TEACHER'S DESK</td></tr></table><p style="text-align:center;border:1px solid #173d80;padding:4pt;margin:0 0 4pt"><b>WHITEBOARD</b></p>`:''}${studentView?'':'<p style="font-size:8pt">D · Dominance &nbsp; I · Influence &nbsp; S · Steadiness &nbsp; C · Compliance</p>'}</div></body></html>`;
+ const url=URL.createObjectURL(new Blob(['\ufeff',html],{type:'application/msword'}));const a=document.createElement('a');a.href=url;a.download='North-Stars-Seating-Plan.doc';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
+let roomFlipped=false;
 function renderRoom(){
  if(roomOrder.filter(i=>i!==null).length!==groups.length)resetRoom();
- $("groupOutput").innerHTML=`<div class="room-tools"><label>Group columns <select id="roomCols">${[4,5].map(n=>`<option ${n===roomCols?'selected':''}>${n}</option>`).join('')}</select></label><button class="secondary" id="resetRoom">Reset positions</button><button class="secondary" id="printRoom">Print seating plan</button></div><p class="room-note">Drag a group heading onto an empty position to move it, or onto another group to swap positions. Group numbers automatically follow classroom positions. Drag any student onto another student to swap seats or group membership. Click two student desks to swap students.</p>${studentView?'':`<div class="disc-legend"><span class="disc-D">D · Dominance</span><span class="disc-I">I · Influence</span><span class="disc-S">S · Steadiness</span><span class="disc-C">C · Compliance</span></div>`}<div class="room-scroll"><div class="room" style="--room-cols:${roomCols}"><div class="room-board">WHITEBOARD</div><div class="room-teacher">TEACHER'S DESK</div><div class="room-windows">WINDOWS</div><div class="room-door front">DOOR</div><div class="room-door back">DOOR</div><div class="room-grid" style="grid-template-columns:repeat(${roomCols},minmax(0,1fr))">${roomOrder.map((i,p)=>i===null?`<div class="room-empty" data-room-position="${p}">${studentView?'':`<span>+ Empty position ${p+1}</span>`}</div>`:`<div class="room-group" data-room-position="${p}"><h3 draggable="${!studentView}" data-group-handle="${p}">Group ${p+1}${studentView?'':' · ↕'}</h3><div class="desk-grid ${groups[i].length===5?'five-desks':''} ${deskShape(i)}">${groups[i].map((s,j)=>`<button type="button" class="desk ${studentView?'':'disc-'+s.d1} ${selectedDesk&&selectedDesk[0]===i&&selectedDesk[1]===j?'selected':''}" draggable="${!studentView}" data-group="${i}" data-seat="${j}"><strong>${esc(s.indexNo||'—')} – ${esc(s.name)}</strong>${studentView?'':`<span class="profile">${esc(s.pg)} · ${esc(s.d1||'—')}/${esc(s.d2||'—')}</span>`}</button>`).join('')}</div>${studentView?'':shapePicker(i,p)}</div>`).join('')}</div></div></div>`;
- $("roomCols").onchange=e=>{roomCols=Number(e.target.value);padRoom();renderRoom()};$("resetRoom").onclick=()=>{resetRoom();renderRoom()};$("printRoom").onclick=()=>window.print();
- $("groupOutput").querySelectorAll('[data-desk-shape]').forEach(el=>el.onclick=()=>{const i=+el.dataset.shapeGroup,v=el.dataset.deskShape;if(!studentView&&optionsFor(i).some(o=>o[0]===v)){deskShapes.set(groups[i],v);renderRoom()}});
+ $("groupOutput").innerHTML=`<div class="room-tools"><label>Group columns <select id="roomCols">${[4,5].map(n=>`<option ${n===roomCols?'selected':''}>${n}</option>`).join('')}</select></label><button class="secondary" id="resetRoom"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.7M3 4v8h8"/></svg>Reset positions</button><button class="secondary" id="flipRoom" aria-pressed="${roomFlipped}" title="Rotate classroom perspective by 180 degrees"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.7M3 4v8h8"/></svg>${roomFlipped?"Return to Normal View":"Flip for Teacher's Reference"}</button><button class="secondary" id="printRoom"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6zM18 12h1"/></svg>Print seating plan</button><button class="secondary" id="downloadRoomDoc"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>Download seating plan (.doc)</button></div><p class="room-note">Drag a group heading onto an empty position to move it, or onto another group to swap positions. Group numbers automatically follow classroom positions. Drag any student onto another student to swap seats or group membership. Click two student desks to swap students.</p>${studentView?'':`<div class="disc-legend"><span class="disc-D">D · Dominance</span><span class="disc-I">I · Influence</span><span class="disc-S">S · Steadiness</span><span class="disc-C">C · Compliance</span></div>`}<div class="room-scroll"><div class="room ${roomFlipped?'room-flipped':''}" style="--room-cols:${roomCols}"><div class="room-board">WHITEBOARD</div><div class="room-teacher">TEACHER'S DESK</div><div class="room-windows">WINDOWS</div><div class="room-door front">DOOR</div><div class="room-door back">DOOR</div><div class="room-grid" style="grid-template-columns:repeat(${roomCols},minmax(0,1fr))">${roomOrder.map((i,p)=>i===null?`<div class="room-empty" data-room-position="${p}">${studentView?'':`<span>+ Empty position ${p+1}</span>`}</div>`:`<div class="room-group" data-room-position="${p}"><h3 draggable="${!studentView}" data-group-handle="${p}">Group ${p+1}${studentView?'':' · ↕'}</h3><div class="desk-grid ${groups[i].length===5?'five-desks':''} ${deskShape(i)}">${groups[i].map((s,j)=>`<button type="button" class="desk ${studentView?'':'disc-'+s.d1} ${selectedDesk&&selectedDesk[0]===i&&selectedDesk[1]===j?'selected':''}" draggable="${!studentView}" data-group="${i}" data-seat="${j}"><strong>${esc(s.indexNo||'—')} – ${esc(s.name)}</strong>${studentView?'':`<span class="profile">${esc(s.pg)} · ${esc(s.d1||'—')}/${esc(s.d2||'—')}</span>`}</button>`).join('')}</div>${studentView?'':shapePicker(i,p)}</div>`).join('')}</div></div></div>`;
+ $("roomCols").onchange=e=>{if(studentView||roomCols===Number(e.target.value))return;recordHistory();roomCols=Number(e.target.value);padRoom();renderRoom()};$("resetRoom").onclick=()=>{if(studentView)return;recordHistory();roomCols=4;groups.forEach(g=>deskShapes.delete(g));resetRoom();renderRoom()};$("flipRoom").onclick=()=>{roomFlipped=!roomFlipped;renderRoom()};$("printRoom").onclick=()=>window.print();$("downloadRoomDoc").onclick=downloadRoomDoc;
+ $("groupOutput").querySelectorAll('[data-desk-shape]').forEach(el=>el.onclick=()=>{const i=+el.dataset.shapeGroup,v=el.dataset.deskShape;if(!studentView&&optionsFor(i).some(o=>o[0]===v)){if(deskShape(i)!==v){recordHistory();deskShapes.set(groups[i],v)}renderRoom()}});
  if(!studentView){
   let drag=null;
   const output=$("groupOutput");
@@ -379,12 +450,12 @@ function renderRoom(){
    const valid=()=>drag&&(drag.type==='group'?el.hasAttribute('data-room-position'):el.hasAttribute('data-seat'));
    el.ondragover=e=>{if(!valid())return;e.preventDefault();e.stopPropagation();e.dataTransfer.dropEffect='move';clear();el.classList.add('drop-target')};
    el.ondragleave=e=>{if(!el.contains(e.relatedTarget))el.classList.remove('drop-target')};
-   el.ondrop=e=>{if(!valid())return;e.preventDefault();e.stopPropagation();if(drag.type==='group'){let a=drag.position,b=+el.dataset.roomPosition;[roomOrder[a],roomOrder[b]]=[roomOrder[b],roomOrder[a]]}else{swapStudents(drag.group,drag.seat,+el.dataset.group,+el.dataset.seat)}drag=null;selectedDesk=null;clear();renderRoom()};
+   el.ondrop=e=>{if(!valid())return;e.preventDefault();e.stopPropagation();if(drag.type==='group'){let a=drag.position,b=+el.dataset.roomPosition;if(a!==b){recordHistory();[roomOrder[a],roomOrder[b]]=[roomOrder[b],roomOrder[a]]}}else{swapStudents(drag.group,drag.seat,+el.dataset.group,+el.dataset.seat)}drag=null;selectedDesk=null;clear();renderRoom()};
   });
  }
  $("groupOutput").querySelectorAll('[data-seat]').forEach(el=>el.onclick=()=>{if(studentView)return;let i=Number(el.dataset.group),j=Number(el.dataset.seat);if(selectedDesk){swapStudents(selectedDesk[0],selectedDesk[1],i,j);selectedDesk=null}else selectedDesk=[i,j];renderRoom()});
 }
-function swapStudents(a,i,b,j){if(studentView||!groups[a]?.[i]||!groups[b]?.[j])return;[groups[a][i],groups[b][j]]=[groups[b][j],groups[a][i]];}
+function swapStudents(a,i,b,j){if(studentView||!groups[a]?.[i]||!groups[b]?.[j]||(a===b&&i===j))return;recordHistory();[groups[a][i],groups[b][j]]=[groups[b][j],groups[a][i]];}
 function bindListSwaps(){
  if(studentView)return;
  let source=null;const output=$("groupOutput");
@@ -401,6 +472,7 @@ function bindListSwaps(){
  });
 }
 function renderGroups(){
+ syncHistory();
  if(!groups.length){$("groupOutput").innerHTML='<div class="empty">Your generated groups will appear here.</div>';return}
  if(showSeats){
   renderRoom();
@@ -411,6 +483,7 @@ function renderGroups(){
 }
 function generate(){
  if(students.length<1){$("groupStatus").textContent="Load student data before generating groups.";return}
+ if(studentView)return;recordHistory();
  if(students.length<4){$("groupStatus").textContent="At least four students are recommended. The app will create one smaller group for this sample.";groups=[students.slice()]}
  else groups=makeGroups();
  resetRoom();
@@ -422,8 +495,8 @@ function generate(){
 function toRows(){return roomOrder.map(original=>original===null?[]:groups[original]).flatMap((g,i)=>g.map((s,j)=>({"Group":`Group ${i+1}`,"Classroom Position":i+1,"Seat":j+1,"Class":s.cls,"Index No.":s.indexNo,"Full Name":s.name,"Gender":s.gender,"Posting Group":s.pg,"DISC 1: My Top Trait":traitLabel(s.d1),"DISC 2: Second Highest Trait":traitLabel(s.d2)})))}
 function download(name,content,type){let blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
 function csv(rows){let keys=Object.keys(rows[0]||{});return [keys,...rows.map(r=>keys.map(k=>r[k]??""))].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\r\n")}
-$("sampleBtn").onclick=()=>{students=sample.map(s=>({...s}));groups=[];renderData();setStatus("Sample class loaded: 38 fictional students with both DISC traits. Generate groups to see the output.");$("groupStatus").textContent="Ready to generate.";$("groupOutput").innerHTML='<div class="empty">Select Generate groups to create your group lists and seating layout.</div>'};
-$("clearBtn").onclick=()=>{students=[];groups=[];renderData();setStatus("Student data cleared.");$("groupOutput").innerHTML='<div class="empty">Your generated groups will appear here.</div>';$("groupStatus").textContent="Waiting for student data.";$("regenerateBtn").disabled=$("exportXlsxBtn").disabled=$("exportCsvBtn").disabled=true};
+$("sampleBtn").onclick=()=>{students=sample.map(s=>({...s}));groups=[];clearHistory();renderData();setStatus("Sample class loaded: 36 fictional students with both DISC traits. Generate groups to see the output.");$("groupStatus").textContent="Ready to generate.";$("groupOutput").innerHTML='<div class="empty">Select Generate groups to create your group lists and seating layout.</div>'};
+$("clearBtn").onclick=()=>{students=[];groups=[];clearHistory();renderData();setStatus("Student data cleared.");$("groupOutput").innerHTML='<div class="empty">Your generated groups will appear here.</div>';$("groupStatus").textContent="Waiting for student data.";$("regenerateBtn").disabled=$("exportXlsxBtn").disabled=$("exportCsvBtn").disabled=true};
 $("templateBtn").onclick=()=>download("student_grouping_template.csv",'Class,Index No.,Full Name,Gender,Posting Group,DISC 1: My Top Trait,DISC 2: Second Highest Trait\\r\\n1-1,1,Example Student,Female,G1,Influence,Compliance\\r\\n',"text/csv;charset=utf-8");
 $("fileInput").onchange=async e=>{
  const f=e.target.files[0];if(!f)return;
@@ -431,7 +504,7 @@ $("fileInput").onchange=async e=>{
   let rows;
   if(f.name.toLowerCase().endsWith(".csv")){let t=await f.text();rows=parseCSV(t)}
   else{if(!window.XLSX)throw Error("Excel reader could not load. Check your internet connection, or save the workbook as CSV and upload again.");let buf=await f.arrayBuffer(),wb=XLSX.read(buf,{type:"array"});rows=XLSX.utils.sheet_to_json(wb.Sheets["ALL Students Responses"]||wb.Sheets[wb.SheetNames[0]],{defval:""})}
-  students=cleanRows(rows);groups=[];renderData();
+  students=cleanRows(rows);groups=[];clearHistory();renderData();
   const missing=students.filter(s=>!s.d1||!s.d2).length;
   const keys=students.map(s=>s.cls+"|"+s.indexNo).filter(x=>!x.endsWith("|"));
   const duplicates=keys.filter((x,i)=>keys.indexOf(x)!==i);
